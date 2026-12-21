@@ -1,0 +1,270 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep Emerald Graphite Foundation -->
+    <linearGradient id="baseBg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#04120E"/>
+      <stop offset="0.45" stop-color="#06190F"/>
+      <stop offset="0.78" stop-color="#072019"/>
+      <stop offset="1" stop-color="#04120E"/>
+    </linearGradient>
+
+    <!-- Soft internal ambient light behind glass tiles (controlled, no neon blobs) -->
+    <radialGradient id="ambientL" cx="0.14" cy="0.92" r="0.48">
+      <stop offset="0" stop-color="#1FC98D" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#0F6B4F" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#04120E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientR" cx="0.78" cy="0.18" r="0.42">
+      <stop offset="0" stop-color="#6EF0C0" stop-opacity="0.26"/>
+      <stop offset="0.42" stop-color="#1FC98D" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#04120E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientCenter" cx="0.62" cy="0.88" r="0.35">
+      <stop offset="0" stop-color="#0F6B4F" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#04120E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Glossy transparent surface sheen -->
+    <linearGradient id="glassTint" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0.22" stop-color="#6EF0C0" stop-opacity="0.03"/>
+      <stop offset="0.52" stop-color="#FFFFFF" stop-opacity="0.01"/>
+      <stop offset="1" stop-color="#1FC98D" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Specular curved top reflection -->
+    <linearGradient id="glossCurve" x1="0" y1="0" x2="0" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="0.45" stop-color="#6EF0C0" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Outer specular glass border -->
+    <linearGradient id="outerBorder" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6EF0C0" stop-opacity="0.62"/>
+      <stop offset="0.28" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#0F6B4F" stop-opacity="0.36"/>
+      <stop offset="0.82" stop-color="#1FC98D" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6EF0C0" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Glass tile fill -->
+    <linearGradient id="tileGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="0.24" stop-color="#6EF0C0" stop-opacity="0.07"/>
+      <stop offset="0.6" stop-color="#0B3A2D" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#04120E" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Tile border -->
+    <linearGradient id="tileBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9FBE6" stop-opacity="0.52"/>
+      <stop offset="0.4" stop-color="#6EF0C0" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#1FC98D" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Pill gradient -->
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6EF0C0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0B3A2D" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Accent word gradient -->
+    <linearGradient id="mintText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9FBE6"/>
+      <stop offset="0.4" stop-color="#6EF0C0"/>
+      <stop offset="1" stop-color="#1FC98D"/>
+    </linearGradient>
+
+    <!-- Traveling glossy sheen sweep -->
+    <linearGradient id="sheenBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#6EF0C0" stop-opacity="0.04"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="0.62" stop-color="#6EF0C0" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Specular top edge traveling glint -->
+    <linearGradient id="edgeGlint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9FBE6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#6EF0C0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Crisp architectural micro-grid (Swiss, not AI dot clouds) -->
+    <pattern id="archGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#6EF0C0" stroke-opacity="0.055" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#6EF0C0" opacity="0.16"/>
+    </pattern>
+
+    <radialGradient id="gridFade" cx="0.68" cy="0.5" r="0.62">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.65" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="300" fill="url(#gridFade)"/>
+    </mask>
+
+    <radialGradient id="dotPulse" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6EF0C0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#1FC98D" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="coverClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="20"/>
+    </clipPath>
+    <clipPath id="tile1Clip"><rect x="706" y="46" width="218" height="98" rx="16"/></clipPath>
+    <clipPath id="tile2Clip"><rect x="938" y="46" width="218" height="98" rx="16"/></clipPath>
+    <clipPath id="tile3Clip"><rect x="706" y="158" width="218" height="98" rx="16"/></clipPath>
+    <clipPath id="tile4Clip"><rect x="938" y="158" width="218" height="98" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#coverClip)">
+    <!-- Base gradient -->
+    <rect width="1200" height="300" fill="url(#baseBg)"/>
+
+    <!-- Subtle breathing internal ambient light -->
+    <rect width="1200" height="300" fill="url(#ambientL)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="300" fill="url(#ambientR)">
+      <animate attributeName="opacity" values="1;0.7;1" dur="11s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="300" fill="url(#ambientCenter)"/>
+
+    <!-- Crisp architectural Swiss grid fading smoothly -->
+    <rect width="1200" height="300" fill="url(#archGrid)" mask="url(#gridMask)"/>
+
+    <!-- Faint structural glass planes in background for authentic depth -->
+    <rect x="688" y="28" width="486" height="246" rx="22" fill="#0B3A2D" fill-opacity="0.18" stroke="#6EF0C0" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="654" y1="36" x2="654" y2="264" stroke="#6EF0C0" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Glossy transparent overlay + curved upper specular reflection -->
+    <rect width="1200" height="300" fill="url(#glassTint)"/>
+    <path d="M 0 0 L 1200 0 L 1200 92 C 880 140, 360 54, 0 118 Z" fill="url(#glossCurve)"/>
+
+    <!-- Left column: crisp editorial hierarchy -->
+    <g transform="translate(54, 46)">
+      <!-- Micro-label glass chip -->
+      <rect x="0" y="0" width="248" height="28" rx="8" fill="url(#pillBg)" stroke="#6EF0C0" stroke-opacity="0.46" stroke-width="1"/>
+      <line x1="12" y1="0.8" x2="236" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="0.9"/>
+      <circle cx="16" cy="14" r="6" fill="url(#dotPulse)">
+        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="16" cy="14" r="2.7" fill="#C9FBE6"/>
+      <text x="31" y="18" fill="#6EF0C0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">MUHAMMAD TAHSIN ABRAR</text>
+
+      <!-- Display Headline -->
+      <text x="0" y="92" fill="#F5F7FA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">Backend Systems</text>
+      <text x="0" y="144" fill="url(#mintText)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">Built for Scale.</text>
+
+      <!-- Direct, grounded subtitle (no AI buzzword soup) -->
+      <text x="1" y="182" fill="#DDE7EE" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">Software Engineer II &amp; Technical Project Lead</text>
+      <g transform="translate(1, 206)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#CFDCE4" opacity="0.78">
+        <text x="0" y="0">Shabuj Global Education (UK)</text>
+        <circle cx="182" cy="-4" r="2" fill="#1FC98D"/>
+        <text x="194" y="0">kijir.com (Qatar)</text>
+        <circle cx="304" cy="-4" r="2" fill="#1FC98D"/>
+        <text x="316" y="0">Chittagong, BD</text>
+      </g>
+    </g>
+
+    <!-- Right column: 2x2 Glossy Frosted Glass Bento Metrics -->
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <!-- Tile 1: 100K+ -->
+      <g>
+        <rect x="706" y="46" width="218" height="98" rx="16" fill="#051812" fill-opacity="0.58"/>
+        <rect x="706" y="46" width="218" height="98" rx="16" fill="url(#tileGlass)" stroke="url(#tileBorder)" stroke-width="1"/>
+        <line x1="726" y1="46.8" x2="904" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+        <g clip-path="url(#tile1Clip)">
+          <rect x="640" y="46" width="90" height="98" transform="skewX(-22)" fill="url(#sheenBand)">
+            <animate attributeName="x" values="620;1060;1060" keyTimes="0;0.35;1" dur="8s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(728, 66)" stroke="#6EF0C0" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 16v-1.5a3 3 0 0 0-3-3H4.5a3 3 0 0 0-3 3V16"/>
+          <circle cx="6.75" cy="5.5" r="3"/>
+          <path d="M16.5 16v-1.5a3 3 0 0 0-2.25-2.9"/>
+          <path d="M12 2.6a3 3 0 0 1 0 5.8"/>
+        </g>
+        <text x="898" y="80" text-anchor="end" fill="#6EF0C0" opacity="0.72" font-size="9.5" font-weight="600" letter-spacing="1.2">REACH</text>
+        <text x="728" y="114" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.8">100K+</text>
+        <text x="728" y="132" fill="#CFDCE4" font-size="11.5" font-weight="500">Users Served</text>
+      </g>
+
+      <!-- Tile 2: 10+ -->
+      <g>
+        <rect x="938" y="46" width="218" height="98" rx="16" fill="#051812" fill-opacity="0.58"/>
+        <rect x="938" y="46" width="218" height="98" rx="16" fill="url(#tileGlass)" stroke="url(#tileBorder)" stroke-width="1"/>
+        <line x1="958" y1="46.8" x2="1136" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+        <g clip-path="url(#tile2Clip)">
+          <rect x="870" y="46" width="90" height="98" transform="skewX(-22)" fill="url(#sheenBand)">
+            <animate attributeName="x" values="860;1290;1290" keyTimes="0;0.35;1" dur="8s" begin="1.4s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(960, 66)" stroke="#6EF0C0" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="9" r="7.5"/>
+          <path d="M1.5 9h15"/>
+          <path d="M9 1.5a11.5 11.5 0 0 1 3 7.5 11.5 11.5 0 0 1-3 7.5 11.5 11.5 0 0 1-3-7.5 11.5 11.5 0 0 1 3-7.5z"/>
+        </g>
+        <text x="1130" y="80" text-anchor="end" fill="#6EF0C0" opacity="0.72" font-size="9.5" font-weight="600" letter-spacing="1.2">GLOBAL</text>
+        <text x="960" y="114" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.8">10+</text>
+        <text x="960" y="132" fill="#CFDCE4" font-size="11.5" font-weight="500">Client Brands</text>
+      </g>
+
+      <!-- Tile 3: $100K+ -->
+      <g>
+        <rect x="706" y="158" width="218" height="98" rx="16" fill="#051812" fill-opacity="0.58"/>
+        <rect x="706" y="158" width="218" height="98" rx="16" fill="url(#tileGlass)" stroke="url(#tileBorder)" stroke-width="1"/>
+        <line x1="726" y1="158.8" x2="904" y2="158.8" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+        <g clip-path="url(#tile3Clip)">
+          <rect x="640" y="158" width="90" height="98" transform="skewX(-22)" fill="url(#sheenBand)">
+            <animate attributeName="x" values="620;1060;1060" keyTimes="0;0.35;1" dur="8s" begin="2.8s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(728, 178)" stroke="#6EF0C0" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 1.5v15"/>
+          <path d="M12.75 4H7.1a2.6 2.6 0 0 0 0 5.2h3.8a2.6 2.6 0 0 1 0 5.2H4.5"/>
+        </g>
+        <text x="898" y="192" text-anchor="end" fill="#6EF0C0" opacity="0.72" font-size="9.5" font-weight="600" letter-spacing="1.2">IMPACT</text>
+        <text x="728" y="226" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.8">$100K+</text>
+        <text x="728" y="244" fill="#CFDCE4" font-size="11.5" font-weight="500">Revenue Generated</text>
+      </g>
+
+      <!-- Tile 4: 20-30% -->
+      <g>
+        <rect x="938" y="158" width="218" height="98" rx="16" fill="#051812" fill-opacity="0.58"/>
+        <rect x="938" y="158" width="218" height="98" rx="16" fill="url(#tileGlass)" stroke="url(#tileBorder)" stroke-width="1"/>
+        <line x1="958" y1="158.8" x2="1136" y2="158.8" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+        <g clip-path="url(#tile4Clip)">
+          <rect x="870" y="158" width="90" height="98" transform="skewX(-22)" fill="url(#sheenBand)">
+            <animate attributeName="x" values="860;1290;1290" keyTimes="0;0.35;1" dur="8s" begin="4.2s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <g transform="translate(960, 178)" stroke="#6EF0C0" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16.5 5.5 10.1 11.9 6.4 8.2 1.5 13.1"/>
+          <polyline points="12 5.5 16.5 5.5 16.5 10"/>
+        </g>
+        <text x="1130" y="192" text-anchor="end" fill="#6EF0C0" opacity="0.72" font-size="9.5" font-weight="600" letter-spacing="1.2">EFFICIENCY</text>
+        <text x="960" y="226" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="-0.8">20-30%</text>
+        <text x="960" y="244" fill="#CFDCE4" font-size="11.5" font-weight="500">Cost Reduction</text>
+      </g>
+    </g>
+
+    <!-- Full-cover subtle glossy diagonal light sweep -->
+    <rect x="-320" y="-40" width="220" height="380" transform="skewX(-20)" fill="url(#sheenBand)" opacity="0.7">
+      <animate attributeName="x" values="-360;1550;1550" keyTimes="0;0.42;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top edge specular light line with moving glint -->
+    <line x1="24" y1="1" x2="1176" y2="1" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="-220" y="0" width="220" height="1.6" fill="url(#edgeGlint)">
+      <animate attributeName="x" from="-220" to="1200" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp glass outer rim -->
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="20" stroke="url(#outerBorder)" stroke-width="1.25" fill="none"/>
+</svg>
