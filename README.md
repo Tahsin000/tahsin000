@@ -109,7 +109,7 @@ Over the past few years I've built backend systems for **10+ companies**, servin
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=tahsin000&bg_color=04120E&color=DDE7EE&line=1FC98D&point=6EF0C0&area=true&area_color=0F6B4F&title_color=6EF0C0&border_color=0F6B4F&hide_border=false&radius=12" alt="Contribution Activity Graph" />
+  <img width="100%" src="./assets/activity-graph.svg" alt="Contribution Graph" />
 </p>
 
 <br />
